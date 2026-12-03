@@ -2,8 +2,8 @@ name: Aggiorna redirect
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # ogni 10 minuti circa (GitHub puo' ritardare di qualche minuto)
-  workflow_dispatch:          # lancio a mano dal tab Actions
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
     inputs:
       test:
         description: "Invia solo un'email di prova"
@@ -12,7 +12,6 @@ on:
 
 permissions:
   contents: write
-  issues: write
 
 concurrency:
   group: aggiorna-redirect
@@ -38,20 +37,26 @@ jobs:
             git push
           fi
 
-      - name: Avviso per email (apro una segnalazione con la tua menzione)
+      - name: Invia email tramite Formspree
         if: steps.agg.outputs.cambiato == 'true' || github.event.inputs.test == 'true'
         env:
-          GH_TOKEN: ${{ github.token }}
-          OWNER: ${{ github.repository_owner }}
+          FORMSPREE_URL: ${{ secrets.FORMSPREE_URL }}
           VECCHIO: ${{ steps.agg.outputs.vecchio }}
           NUOVO: ${{ steps.agg.outputs.nuovo }}
           TEST: ${{ github.event.inputs.test }}
         run: |
-          if [ "$TEST" = "true" ]; then
-            TITOLO="Prova avviso email"
-            CORPO="Ciao @$OWNER, questa e' un'email di prova. Il dominio attuale e' $NUOVO. Se la leggi, gli avvisi funzionano."
-          else
-            TITOLO="Nuovo dominio: $NUOVO"
-            CORPO="Ciao @$OWNER, il dominio e' cambiato: ${VECCHIO:-nessuno} -> $NUOVO. Fonte: canale Telegram Streaming community Sito Ufficiale. Il preferito si aggiorna da solo entro pochi minuti."
+          if [ -z "$FORMSPREE_URL" ]; then
+            echo "ERRORE: Secret FORMSPREE_URL non configurato nelle impostazioni del repository."
+            exit 1
           fi
-          gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITOLO" --body "$CORPO"
+          if [ "$TEST" = "true" ]; then
+            OGGETTO="Prova avviso redirect"
+            MESSAGGIO="Email di prova funzionante. Il dominio attuale e': https://$NUOVO/"
+          else
+            OGGETTO="Nuovo dominio: $NUOVO"
+            MESSAGGIO="Il dominio e' cambiato da ${VECCHIO:-nessuno} a https://$NUOVO/ ed e' gia' stato aggiornato."
+          fi
+          curl -sS -f -X POST "$FORMSPREE_URL" \
+            -H "Accept: application/json" \
+            --data-urlencode "subject=$OGGETTO" \
+            --data-urlencode "message=$MESSAGGIO"
