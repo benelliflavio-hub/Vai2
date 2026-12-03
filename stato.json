@@ -1,6 +1,7 @@
 {
-  "dominio": "streaming-community.id",
-  "ultimo_controllo": "2026-11-23",
+  "dominio": "streamingcommunityz.racing",
+  "messaggio": 210,
+  "ultimo_controllo": "2026-12-03",
   "storico": [
     {
       "data": "2026-11-16",
@@ -9,6 +10,10 @@
     {
       "data": "2026-11-23",
       "dominio": "streaming-community.id"
+    },
+    {
+      "data": "2026-12-03",
+      "dominio": "streamingcommunityz.racing"
     }
   ]
 }
