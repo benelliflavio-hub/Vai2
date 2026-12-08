@@ -1,7 +1,7 @@
 {
-  "dominio": "streamingcommunityz.racing",
-  "messaggio": 210,
-  "ultimo_controllo": "2026-12-03",
+  "dominio": "streamingcommunityz.place",
+  "messaggio": 211,
+  "ultimo_controllo": "2026-12-08",
   "storico": [
     {
       "data": "2026-11-16",
@@ -14,6 +14,10 @@
     {
       "data": "2026-12-03",
       "dominio": "streamingcommunityz.racing"
+    },
+    {
+      "data": "2026-12-08",
+      "dominio": "streamingcommunityz.place"
     }
   ]
 }
