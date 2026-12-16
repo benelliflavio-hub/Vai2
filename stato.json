@@ -1,7 +1,7 @@
 {
-  "dominio": "streamingcommunityz.meme",
-  "messaggio": 213,
-  "ultimo_controllo": "2026-12-15",
+  "dominio": "streamingcommunityz.eat",
+  "messaggio": 214,
+  "ultimo_controllo": "2026-12-16",
   "storico": [
     {
       "data": "2026-11-16",
@@ -26,6 +26,10 @@
     {
       "data": "2026-12-15",
       "dominio": "streamingcommunityz.meme"
+    },
+    {
+      "data": "2026-12-16",
+      "dominio": "streamingcommunityz.eat"
     }
   ]
 }
