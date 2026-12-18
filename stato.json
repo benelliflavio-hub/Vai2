@@ -1,7 +1,7 @@
 {
-  "dominio": "streamingcommunityz.ing",
-  "messaggio": 215,
-  "ultimo_controllo": "2026-12-17",
+  "dominio": "streamingcommunityz.here",
+  "messaggio": 216,
+  "ultimo_controllo": "2026-12-18",
   "storico": [
     {
       "data": "2026-11-16",
@@ -34,6 +34,10 @@
     {
       "data": "2026-12-17",
       "dominio": "streamingcommunityz.ing"
+    },
+    {
+      "data": "2026-12-18",
+      "dominio": "streamingcommunityz.here"
     }
   ]
 }
