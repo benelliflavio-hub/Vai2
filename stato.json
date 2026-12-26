@@ -1,7 +1,7 @@
 {
-  "dominio": "streamingcommunityz.prof",
-  "messaggio": 218,
-  "ultimo_controllo": "2026-12-25",
+  "dominio": "streamingcommunityz.how",
+  "messaggio": 219,
+  "ultimo_controllo": "2026-12-26",
   "storico": [
     {
       "data": "2026-11-16",
@@ -50,6 +50,10 @@
     {
       "data": "2026-12-25",
       "dominio": "streamingcommunityz.prof"
+    },
+    {
+      "data": "2026-12-26",
+      "dominio": "streamingcommunityz.how"
     }
   ]
 }
