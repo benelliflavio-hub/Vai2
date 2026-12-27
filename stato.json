@@ -1,5 +1,5 @@
 {
-  "dominio": "streamingcommunityz.giving",
+  "dominio": "streamingcommunityz.lighting",
   "messaggio": 220,
   "ultimo_controllo": "2026-12-27",
   "storico": [
@@ -62,6 +62,10 @@
     {
       "data": "2026-12-27",
       "dominio": "streamingcommunityz.giving"
+    },
+    {
+      "data": "2026-12-27",
+      "dominio": "streamingcommunityz.lighting"
     }
   ]
 }
