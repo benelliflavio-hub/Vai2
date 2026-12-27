@@ -1,7 +1,7 @@
 {
-  "dominio": "streamingcommunityz.phd",
-  "messaggio": 219,
-  "ultimo_controllo": "2026-12-26",
+  "dominio": "streamingcommunityz.giving",
+  "messaggio": 220,
+  "ultimo_controllo": "2026-12-27",
   "storico": [
     {
       "data": "2026-11-16",
@@ -58,6 +58,10 @@
     {
       "data": "2026-12-26",
       "dominio": "streamingcommunityz.phd"
+    },
+    {
+      "data": "2026-12-27",
+      "dominio": "streamingcommunityz.giving"
     }
   ]
 }
