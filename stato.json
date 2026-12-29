@@ -1,7 +1,7 @@
 {
-  "dominio": "streamingcommunityz.charity",
-  "messaggio": 221,
-  "ultimo_controllo": "2026-12-28",
+  "dominio": "streamingcommunityz.services",
+  "messaggio": 222,
+  "ultimo_controllo": "2026-12-29",
   "storico": [
     {
       "data": "2026-11-16",
@@ -70,6 +70,10 @@
     {
       "data": "2026-12-28",
       "dominio": "streamingcommunityz.charity"
+    },
+    {
+      "data": "2026-12-29",
+      "dominio": "streamingcommunityz.services"
     }
   ]
 }
