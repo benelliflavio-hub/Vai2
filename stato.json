@@ -1,7 +1,7 @@
 {
-  "dominio": "streamingcommunityz.tours",
-  "messaggio": 223,
-  "ultimo_controllo": "2026-12-30",
+  "dominio": "streamingcommunityz.technology",
+  "messaggio": 224,
+  "ultimo_controllo": "2026-12-31",
   "storico": [
     {
       "data": "2026-11-16",
@@ -78,6 +78,10 @@
     {
       "data": "2026-12-30",
       "dominio": "streamingcommunityz.tours"
+    },
+    {
+      "data": "2026-12-31",
+      "dominio": "streamingcommunityz.technology"
     }
   ]
 }
