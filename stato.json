@@ -1,12 +1,8 @@
 {
-  "dominio": "streamingcommunityz.technology",
-  "messaggio": 224,
-  "ultimo_controllo": "2026-12-31",
+  "dominio": "streamingcommunityz.rentals",
+  "messaggio": 225,
+  "ultimo_controllo": "2027-01-01",
   "storico": [
-    {
-      "data": "2026-11-16",
-      "dominio": "streaming-community.army"
-    },
     {
       "data": "2026-11-23",
       "dominio": "streaming-community.id"
@@ -82,6 +78,10 @@
     {
       "data": "2026-12-31",
       "dominio": "streamingcommunityz.technology"
+    },
+    {
+      "data": "2027-01-01",
+      "dominio": "streamingcommunityz.rentals"
     }
   ]
 }
